@@ -3,7 +3,7 @@ const scenes = [
   {src: "Scene 2.PNG", name: "Scene 2: Maya Searching for Pendant"},
   {src: "scene 3.PNG", name: "Scene 3: Alex Appears"},
   {src: "scene 4.PNG", name: "Scene 4: Magical Starfish & Pendant"},
-  {src: "scene5.PNG", name: "Scene 5: Mojito Scene"},
+  {src: "scene5.PNG", name: "Scene 5: Mohito Scene"},
   {src: "scene 6.PNG", name: "Scene 6: Sunrise Ending"}
 ];
 
